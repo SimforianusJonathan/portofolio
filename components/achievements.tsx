@@ -9,7 +9,7 @@ export default function AchievementsSection() {
         <SectionHeading
           eyebrow="Achievements"
           title="Recognition across applied AI, product innovation, and student development."
-          description="National hackathon results, scholarship selection, and acceptance into the Apple Developer Academy Cohort 2027 reflect my work across genomics, manufacturing, mobility, sustainability, and Web3."
+          description="National hackathon results, scholarship selection, and acceptance into the Apple Developer Academy Cohort 2027 reflect my work across genomics, manufacturing, sustainability, and Web3."
         />
 
         <div className="grid gap-5 md:grid-cols-2">

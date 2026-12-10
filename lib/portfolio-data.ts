@@ -13,7 +13,7 @@ export const portfolioData = {
   availability: "Software Developer Engineer Intern at GDP Labs | Astra1st Awardee",
   quickFacts: [
     { value: "3.75", label: "cGPA / 4.00" },
-    { value: "16", label: "Academic & competition projects" },
+    { value: "15", label: "Academic & competition projects" },
     { value: "5", label: "Teaching & research roles" },
     { value: "590", label: "TOEFL Prediction score" },
   ],
@@ -155,24 +155,14 @@ export const portfolioData = {
       period: "2026",
       context: "Top 10 Finalist, BINUS Agentic AI Hackathon - Intelligent Manufacturing Track",
       category: "Applied AI",
+      previewImage: "/identity/material-continuity.png",
       stack: ["AI Agents", "Manufacturing Recovery", "Decision Support"],
-      links: [],
+      links: [
+        { label: "Live Demo", href: "https://material-continuity-antek2-rl.cfapps.ap10.hana.ondemand.com/" },
+      ],
       bullets: [
         "Developed an AI-agent-assisted manufacturing recovery system with team antek2 rl, reaching the Top 10 in the Intelligent Manufacturing track of the BINUS Agentic AI Hackathon 2026.",
         "Helped engineers evaluate material shortages, identify and qualify substitute or recovery options, and make evidence-based material continuity decisions.",
-      ],
-    },
-    {
-      title: "MRT FLEX",
-      subtitle: "Reward-Based Travel Demand Management Concept for MyMRTJKT",
-      period: "2026",
-      context: "Top 5 Finalist, MRT Smart Move Challenge 2026",
-      category: "Product",
-      stack: ["Product Concept", "Reward Design", "Travel Demand Management"],
-      links: [],
-      bullets: [
-        "Developed a reward-based feature concept for MyMRTJKT with team MRT Lodon Inovasi, reaching the Top 5 of the MRT Smart Move Challenge 2026.",
-        "Designed incentives for passengers to shift travel times and distribute peak-hour demand more evenly.",
       ],
     },
     {
@@ -281,7 +271,7 @@ export const portfolioData = {
       previewImage: "/identity/carlok.png",
       stack: ["Django REST Framework", "Next.js", "PostgreSQL", "Docker", "Kubernetes", "Helm"],
       links: [
-        { label: "Live Demo", href: "https://carlok.ppl.cs.ui.ac.id/" },
+        { label: "Live Demo", href: "https://carlok.cs.ui.ac.id/" },
       ],
       bullets: [
         "Contributed to CARLOK and SiRuang admin functionality for room objects, database integration, and file storage for room and facility images.",
@@ -298,7 +288,7 @@ export const portfolioData = {
       previewImage: "/identity/siruang.png",
       stack: ["Django REST Framework", "Next.js", "PostgreSQL", "Docker", "Kubernetes", "Helm"],
       links: [
-        { label: "Live Demo", href: "https://siruang.ppl.cs.ui.ac.id/" },
+        { label: "Live Demo", href: "https://siruang.cs.ui.ac.id/" },
       ],
       bullets: [
         "Built a room borrowing system for Fasilkom UI users, non-Fasilkom UI users, and external UI parties.",
@@ -507,13 +497,6 @@ export const portfolioData = {
       imageUrl: "/identity/achievement-apple-developer-academy.png",
       description:
         "Selected for the Apple Developer Academy Cohort 2027 in Jakarta. The program is scheduled to begin in March 2027.",
-    },
-    {
-      title: "Top 5 Finalist, MRT Smart Move Challenge 2026",
-      context: "MRT FLEX - Team MRT Lodon Inovasi",
-      imageUrl: "/identity/achievement-smart-move.png",
-      description:
-        "Developed MRT FLEX, a reward-based feature concept for MyMRTJKT that encourages passengers to shift travel times and helps distribute peak-hour demand more evenly.",
     },
     {
       title: "Top 10 Finalist, BINUS Agentic AI Hackathon 2026",

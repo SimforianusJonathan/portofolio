@@ -16,7 +16,7 @@ const projectFilters = [
 type ProjectFilter = (typeof projectFilters)[number]['value'];
 
 const projectFilterMap: Record<Exclude<ProjectFilter, 'all'>, string[]> = {
-  software: ['CARLOK', 'SiRuang', 'Bandung Couture', 'EventSphere', 'ReWear+', 'NusaWallet', 'MRT FLEX'],
+  software: ['CARLOK', 'SiRuang', 'Bandung Couture', 'EventSphere', 'ReWear+', 'NusaWallet'],
   web3: ['Creatifi', 'FLEC', 'AgentVeil'],
   'ai-ml': [
     'GenoHack Genomic Dashboard',
