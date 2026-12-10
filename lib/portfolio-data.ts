@@ -10,10 +10,10 @@ export const portfolioData = {
   avatarUrl: "/identity/pasfoto.png",
   summary:
     "Computer Science undergraduate at Universitas Indonesia, building LLM-based AI agents as a Software Developer Engineer Intern at GDP Labs and predictive machine learning for manufacturing through an Astra1st Improvement Project at PT Astra Honda Motor. My work spans applied AI, information retrieval, reinforcement learning, full-stack systems, and Web3, supported by teaching and research experience at Fasilkom UI.",
-  availability: "Software Developer Engineer Intern at GDP Labs | Astra1st Awardee",
+  availability: "Software Developer Engineer Intern at GDP Labs | Astra1st Best Improvement Project",
   quickFacts: [
     { value: "3.75", label: "cGPA / 4.00" },
-    { value: "15", label: "Academic & competition projects" },
+    { value: "14", label: "Academic & competition projects" },
     { value: "5", label: "Teaching & research roles" },
     { value: "590", label: "TOEFL Prediction score" },
   ],
@@ -201,28 +201,36 @@ export const portfolioData = {
       ],
     },
     {
+      title: "Preprocessing “-nya” for Indonesian Information Retrieval",
+      subtitle: "Benchmarking Preprocessing Methods for a Polysemous Indonesian Clitic",
+      period: "2026",
+      context: "Independent Research - Information Retrieval Course, Universitas Indonesia",
+      category: "Research",
+      previewImage: "/identity/indonesian-nya-research.png",
+      previewAlt: "First page of the research paper on preprocessing the Indonesian clitic -nya",
+      previewFit: "contain",
+      stack: ["Information Retrieval", "BM25", "BGE-m3", "MIRACL"],
+      links: [{ label: "GitHub", href: "https://github.com/shaneemichael/TA_TBI" }],
+      bullets: [
+        "Conducted independent research in a four-person team for an Information Retrieval course, comparing five preprocessing strategies for the Indonesian clitic “-nya.”",
+        "Evaluated how each strategy affected BM25 and BGE-m3 retrieval performance on the Indonesian MIRACL dataset.",
+      ],
+    },
+    {
       title: "IDX Massive Multi-Asset Forecasting",
       subtitle: "15-Minute Future Log Return Forecasting for Indonesian Stocks",
       period: "Jun 2026",
       context: "Universitas Indonesia",
       category: "Deep Learning",
-      previewImage: "/identity/idx-forecasting-gru.png",
-      previewImages: [
-        "/identity/idx-forecasting-gru.png",
-        "/identity/idx-forecasting-lstm.png",
-        "/identity/idx-forecasting-tcn.png",
-      ],
+      previewImage: "/identity/idx-forecasting-deephama.png",
+      previewAlt: "DeepHama stacked GRU architecture for multi-asset forecasting",
+      previewFit: "contain",
       stack: ["Python", "PyTorch", "GRU", "LSTM", "TCN", "Time-Series Forecasting", "Pandas"],
-      links: [
-        {
-          label: "Google Drive",
-          href: "https://drive.google.com/drive/folders/17jcei5yt1cqBpWItjJkKbBICngzHs2gV",
-        },
-      ],
+      links: [{ label: "GitHub", href: "https://github.com/SimforianusJonathan/IDX-Stock-Forecasting" }],
       bullets: [
-        "Built a multi-asset forecasting pipeline to predict 15-minute future log returns for 100 active IDX stocks using intraday data from 787 stocks.",
-        "Engineered a robust time-series preprocessing flow covering inf/NaN cleaning, volume log transforms, time-based validation, session-aware 60-minute windows, and submission timestamp alignment.",
-        "Compared GRU, LSTM, and TCN architectures with ablation studies; selected the 2-layer GRU as the main model with the best validation RMSE of 0.006184.",
+        "Developed a deep learning-based multi-asset forecasting system to predict 15-minute future stock returns on the Indonesia Stock Exchange (IDX).",
+        "Preprocessed large-scale intraday data and engineered features for short-term forecasting.",
+        "Developed and compared GRU, LSTM, and TCN architectures to identify the most effective model for short-term market forecasting.",
       ],
     },
     {
@@ -242,24 +250,6 @@ export const portfolioData = {
         "Built a browser-based UMKM support prototype combining a customer storefront, AI chat assistant, and admin dashboard.",
         "Implemented hybrid retrieval with dense vector search, BM25 sparse search, reciprocal rank fusion, and optional reranking.",
         "Designed admin workflows for managing product and FAQ knowledge, then retraining the retrieval pipeline from updated business data.",
-      ],
-    },
-    {
-      title: "AgentVeil",
-      subtitle: "Trustless Payment and Verification System for AI Agents",
-      period: "Mar 2026",
-      context: "Web3 Competition",
-      category: "Web3",
-      previewImage: "/identity/agentveil.png",
-      stack: ["Python", "Solidity", "Rust", "PolkaVM", "EVM", "Smart Contracts"],
-      links: [
-        { label: "GitHub", href: "https://github.com/RelAthalla/AgentVeil" },
-        { label: "Live Demo", href: "https://agent-veil-one.vercel.app/" },
-      ],
-      bullets: [
-        "Developed a blockchain-based escrow and verification system for trustless transactions between autonomous AI agents.",
-        "Implemented Python agents for transaction intent generation, fulfillment, and refund flows connected to Solidity smart contracts.",
-        "Extended the architecture with a Rust-based PolkaVM verifier for advanced verification logic and future zero-knowledge proof integration.",
       ],
     },
     {
@@ -297,22 +287,23 @@ export const portfolioData = {
       ],
     },
     {
-      title: "Vacuum Cleaning Robot MDP",
+      title: "Cleaner Robot",
       subtitle: "Reinforcement Learning and Markov Decision Process Project",
       period: "2026",
       context: "Universitas Indonesia",
       category: "Research",
-      previewImage: "/identity/vacuum-cleaner-rollout.jpeg",
-      previewImages: [
-        "/identity/vacuum-cleaner-rollout.jpeg",
-        "/identity/vacuum-cleaner-mdp-grid.png",
+      previewImage: "/identity/cleaner-robot.png",
+      previewAlt: "Cleaner Robot demo showing the 7×7 benchmark grid and run status",
+      previewFit: "contain",
+      stack: ["Python", "Gymnasium", "MDP", "PPO", "TRPO", "DQN", "A2C", "SAC"],
+      links: [
+        { label: "GitHub", href: "https://github.com/ui-iros/cleaning-robots-gym" },
+        { label: "Live Demo", href: "https://ui-iros.github.io/cleaning-robots-web/" },
       ],
-      stack: ["Python", "Gymnasium", "Reinforcement Learning", "MDP", "DQN", "TRPO"],
-      links: [{ label: "GitHub", href: "https://github.com/RelAthalla/mrl26/tree/p1edp-2306217430" }],
       bullets: [
-        "Designed and implemented a vacuum cleaner environment, including state, action, and reward structures, and integrated it with Gymnasium for training and evaluation.",
-        "Modeled position, battery, dock, obstacles, and dirt levels, with scaled-down and scaled-mid variants to balance realism and computational tractability.",
-        "Analyzed Policy Iteration, Value Iteration, Q-Learning, exhaustive policy search, DQN, Monte Carlo Policy Gradient with and without a baseline, and TRPO.",
+        "Co-developed a Gym-based framework that models a vacuum-cleaning robot as a Markov Decision Process (MDP) with a locked-action mechanism.",
+        "Benchmarked five reinforcement learning algorithms on a 7×7 grid: PPO, TRPO, DQN, A2C, and SAC.",
+        "Compiled the findings into an academic paper and deployed PPO, the best-performing model, in an interactive web demo that visualizes its performance in real time.",
       ],
     },
     {
@@ -334,29 +325,11 @@ export const portfolioData = {
       ],
     },
     {
-      title: "FLEC",
-      subtitle: "Blockchain-Based Freelancer Payment System",
-      period: "Jan 2026",
-      context: "Web3 Competition",
-      category: "Web3",
-      previewImage: "/identity/flec.png",
-      stack: ["React", "Next.js", "ethers.js", "Solidity", "WalletConnect"],
-      links: [
-        { label: "Live Demo", href: "https://flec-frontend-o5a7.vercel.app/" },
-        { label: "GitHub", href: "https://github.com/Flec-labs" },
-      ],
-      bullets: [
-        "Built a decentralized payment agreement system for freelance collaborations using smart contracts.",
-        "Implemented escrow-based payment rules to reduce non-payment risk and stalled transactions.",
-        "Integrated wallet connection and transaction handling for client-freelancer payment flows.",
-      ],
-    },
-    {
       title: "Creatifi",
       subtitle: "Web3 Milestone-Based Crowdfunding Platform",
       period: "Oct 2025",
       context: "Top 15 Ekraf X OJK Hackathon (Infinity Hackathon)",
-      category: "Web3",
+      category: "Full-Stack",
       previewImage: "/identity/creatifi.png",
       stack: ["React", "Next.js", "ethers.js", "WalletConnect", "Solidity"],
       links: [
@@ -375,6 +348,9 @@ export const portfolioData = {
       period: "Feb 2025 - Jul 2025",
       context: "Universitas Indonesia",
       category: "Backend",
+      previewImage: "/identity/eventsphere.png",
+      previewAlt: "Architecture diagram for the EventSphere payment service",
+      previewFit: "contain",
       stack: ["Java Spring Boot", "PostgreSQL", "Thymeleaf", "AWS VM", "Microservices"],
       links: [
         { label: "GitHub Organization", href: "https://github.com/Adpro-B11" },
@@ -410,7 +386,7 @@ export const portfolioData = {
       role: "Software Developer Engineer - Internship",
       period: "2026 - Present",
       location: "Depok, Indonesia",
-      logoUrl: "",
+      logoUrl: "/identity/gdp-labs.png",
       bullets: [
         "Design, develop, integrate, test, and maintain LLM-based AI agents, including prompt design and optimization.",
         "Integrate APIs, databases, and external tools through function/tool calling, and debug and evaluate agent workflows.",
@@ -421,7 +397,7 @@ export const portfolioData = {
       role: "Machine Learning Engineer - Contract, Astra1st Improvement Project",
       period: "2026 - Present",
       location: "Jakarta, Indonesia",
-      logoUrl: "",
+      logoUrl: "/identity/astra-honda-motor.png",
       bullets: [
         "Develop a predictive machine learning model to detect abnormal patterns in motorcycle manufacturing machinery and provide preventive insights for engineering teams.",
         "Translate manufacturing data into actionable signals for preventive maintenance and operational decision-making through an Astra1st Improvement Project.",
@@ -429,24 +405,15 @@ export const portfolioData = {
     },
     {
       organization: "Faculty of Computer Science, Universitas Indonesia",
-      role: "Teaching Assistant - Database",
-      period: "2026 - Present",
+      role: "Teaching Assistant",
+      period: "2026",
       location: "Depok, Indonesia",
       logoUrl: "/identity/ui.png",
-      bullets: [
-        "Assist course instruction and support students in understanding core database topics.",
-        "Help facilitate discussions, assignments, and course-related evaluations.",
-      ],
-    },
-    {
-      organization: "Faculty of Computer Science, Universitas Indonesia",
-      role: "Teaching Assistant - Introduction to Data Science and AI",
-      period: "2026 - Present",
-      location: "Depok, Indonesia",
-      logoUrl: "/identity/ui.png",
-      bullets: [
-        "Assist course instruction and support students in understanding core data science and artificial intelligence topics.",
-        "Help facilitate discussions, assignments, and course-related evaluations.",
+      courses: [
+        "Introduction To AI & Data Science ( July 2026 - December 2026 )",
+        "Database ( July 2026 - December 2026 )",
+        "Numerical Analysis ( Jan 2026 - July 2026 )",
+        "Automata Theory, Languages, and Computation ( Jan 2026 - July 2026 )",
       ],
     },
     {
@@ -460,28 +427,6 @@ export const portfolioData = {
         "Supported literature review by identifying Policy Iteration and Value Iteration works with environments similar to the analyzed settings.",
       ],
     },
-    {
-      organization: "Faculty of Computer Science, Universitas Indonesia",
-      role: "Teaching Assistant - Numerical Analysis",
-      period: "2026",
-      location: "Depok, Indonesia",
-      logoUrl: "/identity/ui.png",
-      bullets: [
-        "Assisted course instruction and supported students in understanding core numerical analysis topics.",
-        "Helped facilitate discussions, assignments, and course-related evaluations.",
-      ],
-    },
-    {
-      organization: "Faculty of Computer Science, Universitas Indonesia",
-      role: "Teaching Assistant - Automata Theory, Languages, and Computation",
-      period: "2026",
-      location: "Depok, Indonesia",
-      logoUrl: "/identity/ui.png",
-      bullets: [
-        "Supported teaching and learning activities for automata theory, formal languages, and computation topics.",
-        "Assisted students through discussions, exercises, and course administration tasks.",
-      ],
-    },
   ],
   achievements: [
     {
@@ -492,11 +437,11 @@ export const portfolioData = {
         "Won first place with an integrated genomic dashboard and mutation hotspot analysis solution designed to support efficient, affordable breast cancer precision diagnostics.",
     },
     {
-      title: "Accepted, Apple Developer Academy @ BINUS",
-      context: "Incoming Cohort 2027 - Jakarta",
-      imageUrl: "/identity/achievement-apple-developer-academy.png",
+      title: "Top 5 Finalist, MRT Smart Move Challenge 2026",
+      context: "MRT FLEX - Team MRT Lodon Inovasi",
+      imageUrl: "/identity/achievement-smart-move.png",
       description:
-        "Selected for the Apple Developer Academy Cohort 2027 in Jakarta. The program is scheduled to begin in March 2027.",
+        "Developed MRT FLEX, a reward-based feature concept for MyMRTJKT that encourages passengers to shift travel times and helps distribute peak-hour demand more evenly.",
     },
     {
       title: "Top 10 Finalist, BINUS Agentic AI Hackathon 2026",
@@ -506,11 +451,11 @@ export const portfolioData = {
         "Developed Material Continuity, an AI-agent-assisted manufacturing recovery system for evaluating material shortages, substitute options, and evidence-based recovery decisions.",
     },
     {
-      title: "Astra1st 2026 Scholarship Awardee",
-      context: "Scholarship Program",
+      title: "Best Improvement Project AHM",
+      context: "Astra1st 2026",
       imageUrl: "/identity/achievement-astra1st.png",
       description:
-        "Selected as one of 33 Astra1st awardees from over 10,000 applicants, with leadership development and an Improvement Project placement at PT Astra Honda Motor.",
+        "The predictive maintenance project at PT Astra Honda Motor was named Best Improvement Project at Astra1st 2026.",
     },
     {
       title: "Silver Medal, Futura Innovation Hub 2026",
@@ -564,17 +509,6 @@ export const portfolioData = {
     "Platform-based Programming",
   ],
   activities: [
-    {
-      organization: "Astra International",
-      role: "Astra1st Scholarship & Leadership Development Participant",
-      period: "2026 - Present",
-      location: "Depok, Indonesia (Hybrid)",
-      logoUrl: "/identity/achievement-astra1st.png",
-      bullets: [
-        "Participate in Astra1st scholarship and leadership development activities.",
-        "Assigned to PT Astra Honda Motor to contribute to an Improvement Project as a Machine Learning Engineer.",
-      ],
-    },
     {
       organization: "Kripto UI x UI Blockchain Club",
       role: "Blockchain Team Researcher",

@@ -43,9 +43,13 @@ export default function ExperienceSection() {
                   </p>
                 </div>
                 <ul className="mt-5 space-y-3">
-                  {exp.bullets.map((item) => (
+                  {('courses' in exp ? exp.courses : exp.bullets).map((item) => (
                     <li key={item} className="flex gap-3 text-sm leading-6 text-muted-foreground">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                      {'courses' in exp ? (
+                        <span className="shrink-0" aria-hidden="true">📖</span>
+                      ) : (
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
+                      )}
                       <span>{item}</span>
                     </li>
                   ))}

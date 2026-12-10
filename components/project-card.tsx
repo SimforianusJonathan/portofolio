@@ -21,7 +21,6 @@ const categoryStyles: Record<string, string> = {
   'Data Science': 'border-sky-400/25 bg-sky-400/10 text-sky-200',
   'Data/IR': 'border-sky-400/25 bg-sky-400/10 text-sky-200',
   'Deep Learning': 'border-fuchsia-400/25 bg-fuchsia-400/10 text-fuchsia-200',
-  Web3: 'border-violet-400/25 bg-violet-400/10 text-violet-200',
   'Full-Stack': 'border-cyan-400/25 bg-cyan-400/10 text-cyan-200',
   Research: 'border-amber-400/25 bg-amber-400/10 text-amber-200',
   Backend: 'border-rose-400/25 bg-rose-400/10 text-rose-200',
@@ -30,10 +29,14 @@ const categoryStyles: Record<string, string> = {
 
 export default function ProjectCard({ project }: ProjectCardProps) {
   const previewImage = 'previewImage' in project ? project.previewImage : undefined;
+  const previewAlt = 'previewAlt' in project ? project.previewAlt : `${project.title} website preview`;
+  const previewFit = 'previewFit' in project && project.previewFit === 'contain'
+    ? 'object-contain'
+    : 'object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]';
   const previewImages =
     'previewImages' in project ? [...project.previewImages] : previewImage ? [previewImage] : [];
-  const previewHref =
-    project.links.find((link) => link.label === 'Live Demo')?.href ?? project.links[0]?.href;
+  const previewLink = project.links.find((link) => link.label === 'Live Demo') ?? project.links[0];
+  const previewHref = previewLink?.href;
   const hasPreview = previewImages.length > 0;
 
   if (!hasPreview) {
@@ -100,19 +103,19 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card transition-all duration-300 hover:-translate-y-1 hover:border-primary hover:shadow-[0_28px_80px_rgba(20,184,166,0.12)]">
-      {previewImages.length === 1 && previewHref && (
+      {previewImages.length === 1 && previewLink && (
         <a
-          href={previewHref}
+          href={previewLink.href}
           target="_blank"
           rel="noopener noreferrer"
           className="block border-b border-border bg-background"
-          aria-label={`Open ${project.title} live preview`}
+          aria-label={`Open ${project.title}: ${previewLink.label}`}
         >
           <div className="aspect-[16/9] overflow-hidden">
             <img
               src={previewImage}
-              alt={`${project.title} website preview`}
-              className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+              alt={previewAlt}
+              className={`h-full w-full ${previewFit}`}
               loading="lazy"
             />
           </div>
@@ -124,8 +127,8 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           <div className="aspect-[16/9] overflow-hidden">
             <img
               src={previewImages[0]}
-              alt={`${project.title} preview`}
-              className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+              alt={previewAlt}
+              className={`h-full w-full ${previewFit}`}
               loading="lazy"
             />
           </div>

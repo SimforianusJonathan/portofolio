@@ -9,7 +9,7 @@ export default function LeadershipSection() {
         <SectionHeading
           eyebrow="Leadership & Activities"
           title="Organization roles that strengthened teamwork and ownership."
-          description="Through Astra1st leadership development and student communities, I contribute to an industry improvement project, blockchain research discussions, and organizational web development."
+          description="My work with student organizations spans blockchain research and web development for campus events."
         />
 
         <div className="grid gap-5 lg:grid-cols-2">

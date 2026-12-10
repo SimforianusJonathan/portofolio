@@ -9,23 +9,22 @@ import SectionHeading from './section-heading';
 const projectFilters = [
   { label: 'All', value: 'all' },
   { label: 'Software (Web & App)', value: 'software' },
-  { label: 'Web3', value: 'web3' },
   { label: 'AI / ML & Data', value: 'ai-ml' },
 ] as const;
 
 type ProjectFilter = (typeof projectFilters)[number]['value'];
 
 const projectFilterMap: Record<Exclude<ProjectFilter, 'all'>, string[]> = {
-  software: ['CARLOK', 'SiRuang', 'Bandung Couture', 'EventSphere', 'ReWear+', 'NusaWallet'],
-  web3: ['Creatifi', 'FLEC', 'AgentVeil'],
+  software: ['CARLOK', 'SiRuang', 'Bandung Couture', 'EventSphere', 'ReWear+', 'NusaWallet', 'Creatifi'],
   'ai-ml': [
     'GenoHack Genomic Dashboard',
     'Material Continuity',
     'IDX Massive Multi-Asset Forecasting',
     'NusaWallet',
     'RAG Project',
-    'Vacuum Cleaning Robot MDP',
+    'Cleaner Robot',
     'Python Search Engine',
+    'Preprocessing “-nya” for Indonesian Information Retrieval',
   ],
 };
 
@@ -56,7 +55,7 @@ export default function ProjectsSection() {
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           eyebrow="Selected Projects"
-          title="Selected work across AI, data, full-stack systems, and Web3."
+          title="Selected work across AI, data, and software engineering."
           description="These projects show how I translate technical concepts into working systems, from search engines and forecasting pipelines to deployed web products, blockchain applications, and AI-assisted support tools."
         />
 
